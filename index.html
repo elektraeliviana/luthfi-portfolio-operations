@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Luthfi Fauzan" />
+  <meta name="description" content="Operations and Logistics Coordinator playbook of Luthfi Fauzan: garment floor stock reconciliation, express parcel dispatch cutoffs, 16-staff shift supervision, and formula-driven MS Excel workbooks." />
+  <title>Luthfi Fauzan | Operations &amp; Logistics Workflow Playbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ops_portfolio_theme');
+        if (saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#overview">Skip to operational playbook</a>
+
+  <!-- ========================================================================
+       STICKY FULL-WIDTH TOP BAR (STARRY.COM CLARITY · LIVE URLS ONLY)
+       ======================================================================== -->
+  <header class="topbar" id="topBar">
+    <div class="topbar-inner">
+      <!-- Left: Portfolio Switcher -->
+      <div class="switcher" id="portfolioSwitcher">
+        <button
+          type="button"
+          class="switcher-btn"
+          id="switcherBtn"
+          aria-haspopup="menu"
+          aria-expanded="false"
+          aria-controls="switcherMenu"
+        >
+          <span class="switcher-dot" aria-hidden="true"></span>
+          <span class="switcher-owner">Luthfi Fauzan</span>
+          <span class="switcher-sep" aria-hidden="true">&middot;</span>
+          <span class="switcher-track">Operations</span>
+          <svg class="switcher-caret" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <div class="switcher-menu" id="switcherMenu" role="menu" aria-label="Switch live portfolio track">
+          <div class="switcher-label">Live Portfolio Tracks</div>
+          <a class="switcher-item" role="menuitem" href="https://luthfi-fauzan-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">
+            <span>
+              Main Hub
+              <small>luthfi-fauzan-portfolio.vercel.app</small>
+            </span>
+            <span class="pill-live">LIVE &nearr;</span>
+          </a>
+          <a class="switcher-item" role="menuitem" href="https://luthfi-fauzan-portfolio.vercel.app/portfolio-dossier/" target="_blank" rel="noopener noreferrer">
+            <span>
+              Ops &amp; Admin Dossier
+              <small>luthfi-fauzan-portfolio.vercel.app/portfolio-dossier/</small>
+            </span>
+            <span class="pill-live">LIVE &nearr;</span>
+          </a>
+          <div class="switcher-item is-current" role="menuitem" aria-current="page">
+            <span>
+              Operations
+              <small>Clean Workflow Blueprint Playbook</small>
+            </span>
+            <span class="pill-current">CURRENT</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Center: Quick In-Page Jump Links -->
+      <nav class="topnav" aria-label="Playbook sections">
+        <a class="topnav-link is-active" href="#overview" data-section="overview">Overview</a>
+        <a class="topnav-link" href="#workflow-gate" data-section="workflow-gate">Workflow Gate</a>
+        <a class="topnav-link" href="#field-proof" data-section="field-proof">Field Proof</a>
+        <a class="topnav-link" href="#shift-board" data-section="shift-board">16-Staff Board</a>
+        <a class="topnav-link" href="#telemetry-workbooks" data-section="telemetry-workbooks">Telemetry</a>
+        <a class="topnav-link" href="#credentials" data-section="credentials">Credentials</a>
+      </nav>
+
+      <!-- Right: Theme & Document Utilities -->
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-ghost" id="themeToggle" aria-label="Toggle Light Blueprint or Dark Console theme">
+          <span id="themeIcon" aria-hidden="true">&#9790;</span>
+          <span id="themeLabel">Dark Console</span>
+        </button>
+        <a class="btn btn-outline" href="assets/CV-Luthfi-Fauzan-Operations.pdf" target="_blank" rel="noopener noreferrer">
+          View Ops CV &nearr;
+        </a>
+        <a class="btn btn-primary" href="assets/Portfolio-Operations-Luthfi-Fauzan.pdf" download>
+          16:9 Ops PDF &darr;
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="blueprint-main">
+
+    <!-- ======================================================================
+         SECTION 01: BLUEPRINT HERO + INTERACTIVE 4-STEP VERIFICATION WORKFLOW
+         ====================================================================== -->
+    <section class="bp-section hero-section" id="overview" data-nav="overview" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span class="eyebrow-pill">
+            <span class="status-led emerald" aria-hidden="true"></span>
+            OPERATIONAL WORKFLOW PLAYBOOK &middot; V3.0
+          </span>
+          <div class="relocation-strip" title="Ready for immediate day, rotating, or 24/7 shifts">
+            <span class="reloc-kicker">Relocation &amp; Shift Corridors:</span>
+            <span>Bandung &middot; Bekasi/Cikarang &middot; Karawang &middot; Tangerang &middot; Jabodetabek &middot; Remote</span>
+          </div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-role-kicker">Luthfi Fauzan &middot; Operations &amp; Logistics Coordinator</div>
+            <h1 class="hero-title" id="hero-title">
+              Floor Stock Reconciliation, Parcel Dispatch Cutoffs &amp; 16-Staff Shift Supervision
+            </h1>
+            <p class="hero-pitch">
+              I bring 3+ years of practical floor, courier route, and 24/7 team operations experience across garment manufacturing at <strong>Jamil Industry</strong>, express parcel delivery and drop-point admin support at <strong>J&amp;T Express</strong>, and remote community supervision at <strong>Empire of Caveine</strong>. My daily habit is simple: verify the intake log early, count physical items on the floor before cutoff, and hand the next shift a clean queue in <strong>MS Excel</strong> and <strong>MS Word</strong>.
+            </p>
+          </div>
+
+          <aside class="hero-quick-card" aria-label="Operational toolset and shift readiness">
+            <div class="quick-card-hdr">SHIFT &amp; FLOOR READINESS SNAPSHOT</div>
+            <ul class="quick-spec-list">
+              <li>
+                <span class="spec-k">Daily Spreadsheets</span>
+                <span class="spec-v">MS Excel (<code>SUMIFS</code>, <code>COUNTIFS</code>, <code>IF</code>)</span>
+              </li>
+              <li>
+                <span class="spec-k">Templates &amp; Audits</span>
+                <span class="spec-v">MS Word Replies, SWOT (3-14 pp.), 81-p. Rulebook</span>
+              </li>
+              <li>
+                <span class="spec-k">Floor &amp; Batch Prep</span>
+                <span class="spec-v">CorelDraw (Names-Only Labels) &middot; Python CSV</span>
+              </li>
+              <li>
+                <span class="spec-k">Speed &amp; English</span>
+                <span class="spec-v">100 WPM (98% Acc.) &middot; EF SET C2 (71/100)</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <!-- 3 Crisp Scannable Proof Blocks (Starry-Inspired Stat Strip) -->
+        <div class="stat-strip" aria-label="Verified operational proof metrics">
+          <div class="stat-block accent-emerald">
+            <div class="stat-sector">01 &middot; JAMIL INDUSTRY (GARMENT FLOOR &middot; JUN - JUL 2025)</div>
+            <div class="stat-number">50-100 Daily Orders &middot; 0 Discrepancies</div>
+            <p class="stat-caption">
+              Matched daily MS Excel order logs against end-of-shift physical stock counts across a 6-person warehouse and production team.
+            </p>
+          </div>
+
+          <div class="stat-block accent-cyan">
+            <div class="stat-sector">02 &middot; J&amp;T EXPRESS (SPRINTER &amp; HUB SUPPORT &middot; JUN 2022 - MAR 2024)</div>
+            <div class="stat-number">20-50 Daily Parcels &middot; 21 Mos</div>
+            <p class="stat-caption">
+              Reconciled printed waybill manifests bag by bag before cutoff and separated courier-unknown address vs. multi-day vacant-house <em>retur</em>.
+            </p>
+          </div>
+
+          <div class="stat-block accent-amber">
+            <div class="stat-sector">03 &middot; EMPIRE OF CAVEINE (REMOTE 24/7 OPS &middot; JUN 2024 - PRESENT)</div>
+            <div class="stat-number">40,000+ Members &middot; 16 Staff &middot; 0 Major Escalations</div>
+            <p class="stat-caption">
+              Supervised 16 staff across 4 jobdesks for 2.5+ years with cooperative off-day peer cover and <em>Golongan I-VI</em> Major vs. Minor triage.
+            </p>
+          </div>
+        </div>
+
+        <!-- Signature Interactive 4-Step Daily Verification Workflow Diagram -->
+        <div class="workflow-blueprint" aria-labelledby="wf-heading">
+          <div class="wf-header">
+            <div>
+              <span class="wf-kicker">REPRODUCIBLE DAILY CONTROL PIPELINE</span>
+              <h2 class="wf-title" id="wf-heading">4-Step Shift Verification Workflow</h2>
+            </div>
+            <span class="wf-hint">Click, hover, or press Tab / Arrow keys on any step to inspect gate mechanics</span>
+          </div>
+
+          <!-- SVG Connector Track (data-to-viz inspired directional flow) -->
+          <div class="wf-svg-track" aria-hidden="true">
+            <svg viewBox="0 0 1000 44" class="wf-svg" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <marker id="wfArrowBase" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                  <path d="M1,1 L7,4 L1,7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </marker>
+              </defs>
+              <!-- Connectors -->
+              <line id="wfSeg1" class="wf-seg is-flow" x1="145" y1="22" x2="355" y2="22" />
+              <polygon id="wfArr1" class="wf-arr is-lit" points="353,17 363,22 353,27" />
+
+              <line id="wfSeg2" class="wf-seg" x1="405" y1="22" x2="605" y2="22" />
+              <polygon id="wfArr2" class="wf-arr" points="603,17 613,22 603,27" />
+
+              <line id="wfSeg3" class="wf-seg" x1="655" y1="22" x2="855" y2="22" />
+              <polygon id="wfArr3" class="wf-arr" points="853,17 863,22 853,27" />
+
+              <!-- Active node halo pulse -->
+              <circle id="wfHalo0" class="wf-halo is-current" cx="125" cy="22" r="11" />
+              <circle id="wfHalo1" class="wf-halo" cx="380" cy="22" r="11" />
+              <circle id="wfHalo2" class="wf-halo" cx="630" cy="22" r="11" />
+              <circle id="wfHalo3" class="wf-halo" cx="880" cy="22" r="11" />
+
+              <!-- Step Anchor Nodes -->
+              <circle id="wfDot0" class="wf-dot is-current" cx="125" cy="22" r="11" />
+              <text x="125" y="25.5" text-anchor="middle" class="wf-dot-txt is-current" id="wfTxt0">01</text>
+
+              <circle id="wfDot1" class="wf-dot" cx="380" cy="22" r="11" />
+              <text x="380" y="25.5" text-anchor="middle" class="wf-dot-txt" id="wfTxt1">02</text>
+
+              <circle id="wfDot2" class="wf-dot" cx="630" cy="22" r="11" />
+              <text x="630" y="25.5" text-anchor="middle" class="wf-dot-txt" id="wfTxt2">03</text>
+
+              <circle id="wfDot3" class="wf-dot" cx="880" cy="22" r="11" />
+              <text x="880" y="25.5" text-anchor="middle" class="wf-dot-txt" id="wfTxt3">04</text>
+            </svg>
+          </div>
+
+          <!-- 4 Clickable / Keyboard-Accessible Step Buttons -->
+          <div class="wf-steps-grid" role="tablist" aria-label="4-step daily operational verification pipeline">
+            <button
+              type="button"
+              class="wf-step-btn is-active"
+              role="tab"
+              id="wf-tab-0"
+              aria-selected="true"
+              tabindex="0"
+              aria-controls="wfDetailPanel"
+              data-wf-step="0"
+            >
+              <span class="wf-step-top">
+                <span class="wf-step-num">STEP 01</span>
+                <span class="wf-step-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+              <span class="wf-step-name">01 Intake &amp; Duplicate Check</span>
+              <span class="wf-step-sub">Filter chat duplicates, nameless orders &amp; open queues</span>
+            </button>
+
+            <button
+              type="button"
+              class="wf-step-btn"
+              role="tab"
+              id="wf-tab-1"
+              aria-selected="false"
+              tabindex="-1"
+              aria-controls="wfDetailPanel"
+              data-wf-step="1"
+            >
+              <span class="wf-step-top">
+                <span class="wf-step-num">STEP 02</span>
+                <span class="wf-step-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+              <span class="wf-step-name">02 Physical Stock / Bag Match</span>
+              <span class="wf-step-sub">Verify raw floor blanks &amp; bag counts vs. manifest</span>
+            </button>
+
+            <button
+              type="button"
+              class="wf-step-btn"
+              role="tab"
+              id="wf-tab-2"
+              aria-selected="false"
+              tabindex="-1"
+              aria-controls="wfDetailPanel"
+              data-wf-step="2"
+            >
+              <span class="wf-step-top">
+                <span class="wf-step-num">STEP 03</span>
+                <span class="wf-step-arrow" aria-hidden="true">&rarr;</span>
+              </span>
+              <span class="wf-step-name">03 Label &amp; Waybill Audit</span>
+              <span class="wf-step-sub">Names-only label files &amp; separated <em>retur</em> logs</span>
+            </button>
+
+            <button
+              type="button"
+              class="wf-step-btn"
+              role="tab"
+              id="wf-tab-3"
+              aria-selected="false"
+              tabindex="-1"
+              aria-controls="wfDetailPanel"
+              data-wf-step="3"
+            >
+              <span class="wf-step-top">
+                <span class="wf-step-num">STEP 04</span>
+                <span class="wf-step-arrow" aria-hidden="true">&#10003;</span>
+              </span>
+              <span class="wf-step-name">04 Shift-Close Handoff</span>
+              <span class="wf-step-sub">0-variance reconciliation &amp; 16-staff peer cover</span>
+            </button>
+          </div>
+
+          <!-- Live Step Detail Inspection Panel -->
+          <div class="wf-detail-panel" id="wfDetailPanel" role="tabpanel" aria-labelledby="wf-tab-0" aria-live="polite">
+            <div class="wf-detail-hdr">
+              <div class="wf-detail-title-wrap">
+                <span class="badge badge-cyan" id="wfDetailStepBadge">STEP 01 OF 04</span>
+                <h3 class="wf-detail-title" id="wfDetailTitle">01 Intake &amp; Duplicate Check</h3>
+              </div>
+              <div class="wf-tool-pills" id="wfDetailToolPills">
+                <span class="tool-chip">MS Excel</span>
+                <span class="tool-chip">MS Word</span>
+              </div>
+            </div>
+
+            <div class="wf-detail-cols">
+              <div class="wf-col">
+                <span class="wf-col-label">Ground Trigger</span>
+                <p class="wf-col-body" id="wfColTrigger">
+                  New garment orders arrive across shift chats (some forwarded twice or missing custom name strings), while incoming 24/7 tickets and staff off-day notices open the shift.
+                </p>
+              </div>
+              <div class="wf-col">
+                <span class="wf-col-label">Exact Tool Used</span>
+                <p class="wf-col-body" id="wfColTool">
+                  MS Excel intake sheet for order ID and phone cross-checks, paired with standardized MS Word confirmation templates and written jobdesk task lists.
+                </p>
+              </div>
+              <div class="wf-col">
+                <span class="wf-col-label">Verification Gate</span>
+                <p class="wf-col-body" id="wfColGate">
+                  I hold nameless custom orders until spelling is confirmed in writing, strip duplicate rows before blank garments are pulled, and pair peer cover for off-day staff.
+                </p>
+              </div>
+              <div class="wf-col wf-col-result">
+                <span class="wf-col-label">Verified Result</span>
+                <p class="wf-col-body" id="wfColResult">
+                  Zero double stock pulls across the 6-person garment team and 100% assigned shift task queues before floor work starts.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 02: INTERACTIVE BEFORE VS. AFTER OPERATIONAL BOTTLENECK GATE
+         ====================================================================== -->
+    <section class="bp-section" id="workflow-gate" data-nav="workflow-gate" aria-labelledby="sec02-title">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <div class="sec-eyebrow">SECTION 02 &middot; OPERATIONAL BOTTLENECK GATE</div>
+            <h2 class="sec-title" id="sec02-title">Uncontrolled Floor vs. With Shift Verification Gate</h2>
+            <p class="sec-desc">
+              Toggle between what breaks on an unchecked shift and the exact daily verification gate I applied across Jamil Industry, J&amp;T Express, and Empire of Caveine.
+            </p>
+          </div>
+
+          <div class="gate-toggle-bar" role="group" aria-label="Switch between uncontrolled floor and shift verification gate">
+            <button type="button" class="gate-pill" id="btnGateBefore" data-mode="before" aria-pressed="false">
+              Uncontrolled Floor
+            </button>
+            <button type="button" class="gate-pill is-active" id="btnGateAfter" data-mode="after" aria-pressed="true">
+              With Shift Verification Gate
+            </button>
+          </div>
+        </div>
+
+        <div class="bottleneck-grid" id="bottleneckGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 03: GROUNDED FIELD CASE STUDIES & SANITIZED CONTROL TABLES
+         ====================================================================== -->
+    <section class="bp-section" id="field-proof" data-nav="field-proof" aria-labelledby="sec03-title">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <div class="sec-eyebrow">SECTION 03 &middot; VERIFIED FIELD &amp; REMOTE EXPERIENCE</div>
+            <h2 class="sec-title" id="sec03-title">Grounded Case Studies &amp; Sanitized Shift Control Tables</h2>
+            <p class="sec-desc">
+              Real operational workflows across garment production, express parcel logistics, and 24/7 team supervision, presented with customer and staff names redacted.
+            </p>
+          </div>
+          <span class="badge badge-sanitized">Sanitized Structure &middot; Names Redacted</span>
+        </div>
+
+        <!-- Side-by-Side Primary Floor & Route Exhibits: Jamil Industry + J&T Express -->
+        <div class="case-two-col">
+          <!-- Case 01: Jamil Industry -->
+          <article class="bp-card">
+            <div class="case-card-top">
+              <div>
+                <div class="case-period">JUN 2025 - JUL 2025 &middot; KAB. BANDUNG &middot; INTERNSHIP</div>
+                <h3 class="case-heading">Jamil Industry &middot; Garment Floor &amp; Stock Reconciliation</h3>
+                <div class="case-sub">50-100 Daily Garment Orders &middot; 6-Person Warehouse &amp; Production Team &middot; 0 Discrepancies</div>
+              </div>
+              <span class="badge badge-sanitized">Sanitized Structure &middot; Names Redacted</span>
+            </div>
+
+            <p class="case-prose">
+              I processed, logged, and checked <strong>50-100 daily garment orders</strong> in MS Excel and matched daily order logs against end-of-shift physical stock counts for a 6-person floor and warehouse team with <strong>zero order discrepancies</strong>. On the floor, I checked raw material needs directly with staff and coordinated custom name-print handoffs right after packaging or batch prep.
+            </p>
+
+            <div class="honesty-box">
+              <span class="honesty-kicker">Tooling Scope &amp; CorelDraw Honesty Note</span>
+              Logged daily orders in <strong>MS Excel</strong>, stored standardized floor coordination and vendor/status reply templates in <strong>MS Word</strong>, and used <strong>CorelDraw strictly for typing/writing customer names onto garment-section label files (<code>CDR-SEC-A</code> and <code>CDR-SEC-B</code>) and nothing more</strong>.
+            </div>
+
+            <div class="table-wrap">
+              <table class="bp-table" aria-label="Jamil Industry sanitized edge-case verification table">
+                <thead>
+                  <tr>
+                    <th>Edge Case</th>
+                    <th>Floor Trigger</th>
+                    <th>My Control Action</th>
+                    <th>Shift Outcome</th>
+                  </tr>
+                </thead>
+                <tbody id="jamilCaseBody">
+                  <tr>
+                    <td><strong>Nameless Custom</strong></td>
+                    <td>Custom garment paid without buyer name string</td>
+                    <td>Held row in MS Excel; sent MS Word spelling prompt</td>
+                    <td class="mono"><span class="badge badge-emerald">0 misprints</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Chat Duplicate</strong></td>
+                    <td>Same garment order forwarded twice in shift chat</td>
+                    <td>Checked ID/phone in MS Excel before blank stock pull</td>
+                    <td class="mono"><span class="badge badge-cyan">Dup prevented</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Packaging &rarr; Name-Print</strong></td>
+                    <td>Batch packed; custom label text needed for heat press</td>
+                    <td>Checked materials; typed names into <code>CDR-SEC-A/B</code></td>
+                    <td class="mono"><span class="badge badge-amber">Names-only</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Return Request</strong></td>
+                    <td>Buyer requested item/size return after entry</td>
+                    <td>Logged MS Word reply template; adjusted bin check</td>
+                    <td class="mono"><span class="badge badge-emerald">0 variance</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Case 02: J&T Express -->
+          <article class="bp-card">
+            <div class="case-card-top">
+              <div>
+                <div class="case-period">JUN 2022 - MAR 2024 (21 MOS) &middot; KAB. BANDUNG &middot; PART-TIME &amp; SEASONAL FULL-TIME</div>
+                <h3 class="case-heading">J&amp;T Express &middot; Sprinter Routes &amp; Drop-Point Admin Support</h3>
+                <div class="case-sub">20-50 Daily Parcels &middot; Pre-Cutoff Waybill Manifest Match &amp; Separated Retur Control</div>
+              </div>
+              <span class="badge badge-sanitized">Sanitized Structure &middot; Names Redacted</span>
+            </div>
+
+            <p class="case-prose">
+              I delivered <strong>20-50 parcels daily</strong> on schedule across 21 months (running routes after classes on weekdays and full-time shifts on free days and semester breaks). At the drop point, I matched printed courier waybill manifests bag by bag against physical parcel counts so outgoing waves met daily dispatch cutoffs.
+            </p>
+
+            <div class="honesty-box">
+              <span class="honesty-kicker">Drop-Point Support vs. Field Sprinter Bottlenecks</span>
+              In <strong>drop-point admin support</strong>, I wrote up and logged formal <em>retur</em> entries whenever a <strong>delivery address remained unknown to the courier</strong>. On <strong>Sprinter routes</strong>, I handled clusters of unknown addresses plus multi-day vacant houses ("no people inside for days") via recipient phone/WhatsApp follow-up and shift-close handback checks.
+            </div>
+
+            <div class="table-wrap">
+              <table class="bp-table" aria-label="J&T Express sanitized manifest and retur verification table">
+                <thead>
+                  <tr>
+                    <th>Control Stage</th>
+                    <th>Ground Trigger</th>
+                    <th>My Verification &amp; Follow-Up</th>
+                    <th>Result</th>
+                  </tr>
+                </thead>
+                <tbody id="jntCaseBody">
+                  <tr>
+                    <td><strong>Pre-Dispatch Manifest</strong></td>
+                    <td>AM/PM wave bags staged under cutoff clock</td>
+                    <td>Counted physical parcels bag by bag vs. printed manifest</td>
+                    <td class="mono"><span class="badge badge-emerald">Cutoff met</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Courier-Unknown Retur</strong></td>
+                    <td>Street/alley address remained unknown on route</td>
+                    <td>Verified attempt notes; logged formal drop-point <em>retur</em></td>
+                    <td class="mono"><span class="badge badge-amber">Clean retur</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Vacant-House Cluster</strong></td>
+                    <td>Unclear address + no people inside for days</td>
+                    <td>Grouped RT/RW stops; phone/WA follow-up &amp; handback</td>
+                    <td class="mono"><span class="badge badge-cyan">0 missing</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+
+        <!-- Case 03: Empire of Caveine Full-Width Supporting Case Card -->
+        <article class="bp-card caveine-case-card">
+          <div class="case-card-top">
+            <div>
+              <div class="case-period">JUN 2024 - PRESENT (2.5+ YRS) &middot; REMOTE FREELANCE &middot; 24/7 OPERATIONS</div>
+              <h3 class="case-heading">Empire of Caveine &middot; Head Administrator / Operations &amp; Community Manager</h3>
+              <div class="case-sub">40,000+ Members &middot; 16-Person Staff Team Across 4 Jobdesks &middot; 0 Major Escalations</div>
+            </div>
+            <span class="badge badge-sanitized">Sanitized Structure &middot; Names Redacted</span>
+          </div>
+
+          <div class="caveine-split">
+            <div>
+              <p class="case-prose" style="margin-bottom:0.75rem;">
+                I manage daily 24/7 operations for <strong>40,000+ members</strong> and supervise a <strong>16-person staff team</strong> across 4 jobdesks with <strong>zero major escalations</strong> over 2.5+ years. I write clear multi-jobdesk task lists, track staff off days and inactivity in <strong>MS Excel</strong>, organize cooperative peer task cover, and split incidents by impact: I handle <strong>Major-Impact</strong> cases directly and delegate <strong>Minor-Impact</strong> queues to on-shift staff and peer covers.
+              </p>
+              <div class="tag-row">
+                <span class="tool-chip">16-Staff Shift Cover</span>
+                <span class="tool-chip">MS Excel Task Backlogs</span>
+                <span class="tool-chip">MS Word SWOT (3-14 pp.)</span>
+                <span class="tool-chip">Golongan I-VI Triage</span>
+              </div>
+            </div>
+
+            <div class="honesty-box" style="margin-bottom:0;">
+              <span class="honesty-kicker">81-Page Rulebook &amp; MS Office Attribution</span>
+              Leadership originally wrote the <strong>81-page</strong> community rulebook (<em>Piagam Agung</em> 33 pp. and <em>Kitab Hukum</em> 48 pp., <em>Golongan I-VI</em>). I maintained, amended, and enforced all 81 pages, and produced 3-to-14-page staff SWOT reviews, scored trial recruitment reports, interview evaluations, and 3-month conflict logs strictly in <strong>MS Word</strong> and <strong>MS Excel</strong>.
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 04: 16-STAFF SHIFT DEPARTURE BOARD & GOLONGAN I-VI LADDER
+         ====================================================================== -->
+    <section class="bp-section" id="shift-board" data-nav="shift-board" aria-labelledby="sec04-title">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <div class="sec-eyebrow">SECTION 04 &middot; 24/7 SHIFT SUPERVISION &amp; IMPACT ROUTING</div>
+            <h2 class="sec-title" id="sec04-title">16-Staff Shift Departure Board &amp; Golongan I-VI Escalation Ladder</h2>
+            <p class="sec-desc">
+              Filter all 16 staff slots across 4 jobdesks to see how scheduled off days and inactivity flags pair with active peers for 100% effective shift coverage.
+            </p>
+          </div>
+          <div class="sec-badges">
+            <span class="badge badge-sanitized">Sanitized Structure &middot; Names Redacted</span>
+            <span class="badge badge-emerald">Effective Coverage: 16 / 16 (100.0%)</span>
+          </div>
+        </div>
+
+        <div class="bp-card">
+          <div class="board-controls">
+            <div class="filter-group" role="group" aria-label="Filter 16-staff shift roster by status">
+              <button type="button" class="filter-btn is-active" aria-pressed="true" data-roster-filter="ALL">All 16 Staff</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-roster-filter="Active">Active On-Shift (11)</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-roster-filter="COVERED">Peer Covered (5)</button>
+            </div>
+            <div class="filter-group" role="group" aria-label="Filter 16-staff shift roster by jobdesk">
+              <button type="button" class="filter-btn is-active" aria-pressed="true" data-jobdesk-filter="ALL">All 4 Jobdesks</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-jobdesk-filter="Live Gate & Raid Watch">Gate &amp; Raid</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-jobdesk-filter="Ticket & Dispute Desk">Ticket &amp; Dispute</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-jobdesk-filter="Event & Channel Ops">Event &amp; Channel</button>
+              <button type="button" class="filter-btn" aria-pressed="false" data-jobdesk-filter="Trial Staff & Audit Support">Trial &amp; Audit</button>
+            </div>
+          </div>
+
+          <div class="roster-grid" id="rosterGrid" aria-live="polite"></div>
+
+          <div class="ladder-divider">
+            <span class="ladder-label">Golongan I-VI Rulebook Escalation &amp; Major vs. Minor Impact Routing</span>
+            <span class="ladder-note">Minor Impact (Golongan I-III) &rarr; Staff + Peer Cover &nbsp;|&nbsp; Major Impact (Golongan IV-VI) &rarr; Head Admin Direct</span>
+          </div>
+
+          <div class="escalation-strip">
+            <div class="gol-step">
+              <div class="gol-code">GOLONGAN I</div>
+              <div class="gol-name">Light Formatting / Cooldown</div>
+              <div class="gol-route">Minor Impact &rarr; Staff + Peer Cover</div>
+            </div>
+            <div class="gol-step">
+              <div class="gol-code">GOLONGAN II</div>
+              <div class="gol-name">Queue Friction / Room Misuse</div>
+              <div class="gol-route">Minor Impact &rarr; Staff + Peer Cover</div>
+            </div>
+            <div class="gol-step">
+              <div class="gol-code">GOLONGAN III</div>
+              <div class="gol-name">Repeat Warning / Nickname Gate</div>
+              <div class="gol-route">Minor Impact &rarr; Staff + MS Excel Log</div>
+            </div>
+            <div class="gol-step major">
+              <div class="gol-code">GOLONGAN IV</div>
+              <div class="gol-name">Organized Loophole Testing</div>
+              <div class="gol-route">Major Impact &rarr; Head Admin Direct</div>
+            </div>
+            <div class="gol-step major">
+              <div class="gol-code">GOLONGAN V</div>
+              <div class="gol-name">Coordinated Raid / Appeal Dispute</div>
+              <div class="gol-route">Major Impact &rarr; Head Admin + MS Word</div>
+            </div>
+            <div class="gol-step major">
+              <div class="gol-code">GOLONGAN VI</div>
+              <div class="gol-name">Severe Security / Phishing Wave</div>
+              <div class="gol-route">Major Impact &rarr; Head Admin Immediate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 05: 3-MODULE INTERACTIVE CHART.JS MS EXCEL TELEMETRY CONSOLE
+         ====================================================================== -->
+    <section class="bp-section" id="telemetry-workbooks" data-nav="telemetry-workbooks" aria-labelledby="sec05-title">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <div class="sec-eyebrow">SECTION 05 &middot; FORMULA-DRIVEN MS EXCEL WORKBOOKS &amp; PYTHON HELPER</div>
+            <h2 class="sec-title" id="sec05-title">3-Module Interactive Operations Telemetry Console</h2>
+            <p class="sec-desc">
+              Inspect all three downloadable MS Excel workbooks powered by <code>SUMIFS</code>, <code>COUNTIFS</code>, <code>COUNTIF</code>, zero-safe <code>%</code> ratios, and <code>IF</code> verification gates. Hover any chart bar or point for exact shift-close comparison tooltips.
+            </p>
+          </div>
+          <span class="badge badge-amber">Practice / Sanitized Dataset</span>
+        </div>
+
+        <div class="bp-card">
+          <!-- 3 Module Tabs -->
+          <div class="console-tabs" role="tablist" aria-label="Operations telemetry workbook modules">
+            <button type="button" class="console-tab is-active" role="tab" id="tab-btn-stock" aria-selected="true" aria-controls="pane-stock" data-tab="stock">
+              <span class="tab-num">WORKBOOK 01 &middot; 14 SHIFTS &middot; 28 BATCHES</span>
+              <span class="tab-title">01 Stock Reconciliation</span>
+            </button>
+            <button type="button" class="console-tab" role="tab" id="tab-btn-dispatch" aria-selected="false" aria-controls="pane-dispatch" data-tab="dispatch">
+              <span class="tab-num">WORKBOOK 02 &middot; 14 DAYS &middot; 28 WAVES</span>
+              <span class="tab-title">02 Dispatch Cutoff &amp; Retur</span>
+            </button>
+            <button type="button" class="console-tab" role="tab" id="tab-btn-shift" aria-selected="false" aria-controls="pane-shift" data-tab="shift">
+              <span class="tab-num">WORKBOOK 03 &middot; 16 STAFF &middot; 16 INCIDENTS</span>
+              <span class="tab-title">03 16-Staff Shift &amp; SLA</span>
+            </button>
+          </div>
+
+          <!-- PANE 01: STOCK RECONCILIATION -->
+          <div class="console-pane is-active" id="pane-stock" role="tabpanel" aria-labelledby="tab-btn-stock">
+            <div class="telemetry-kpis">
+              <div class="t-kpi">
+                <span class="k">14-Shift Verified Orders</span>
+                <span class="v cyan" id="kpiStockVerified">1,027 pcs</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Physical Stock Count</span>
+                <span class="v" id="kpiStockPhysical">1,027 pcs</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Pre-Shift Flags Caught</span>
+                <span class="v amber" id="kpiStockFlags">64 caught (28 dup / 22 hold / 14 ret)</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Net Shift Variance</span>
+                <span class="v emerald" id="kpiStockVar">0 Discrepancies</span>
+              </div>
+            </div>
+
+            <div class="formula-bar">
+              <span class="formula-meta">Workbook Formula (<code>Shift_Close_Order_Stock_Reconciliation.xlsx</code> &rarr; <code>Shift Close Summary</code>):</span>
+              <code>=SUMIFS('Daily Order Ledger'!$H$6:$H$33,'Daily Order Ledger'!$B$6:$B$33,B8,'Daily Order Ledger'!$C$6:$C$33,"CDR-SEC-A")   |   Variance: =J8-I8</code>
+            </div>
+
+            <div class="chart-grid-two">
+              <div class="chart-box">
+                <div class="chart-box-hdr">
+                  <span class="chart-box-title">14-Shift Verified Orders (<code>CDR-SEC-A</code> + <code>CDR-SEC-B</code>) vs. Physical Stock</span>
+                  <span class="badge badge-amber">Practice / Sanitized Dataset</span>
+                </div>
+                <div class="canvas-holder">
+                  <canvas id="chartStockMain"></canvas>
+                </div>
+              </div>
+              <div class="chart-box">
+                <div class="chart-box-hdr">
+                  <span class="chart-box-title">Pre-Close Exceptions Caught Across 14 Shifts</span>
+                  <span class="badge badge-cyan">Duplicates &middot; Nameless &middot; Returns</span>
+                </div>
+                <div class="canvas-holder">
+                  <canvas id="chartStockExceptions"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="bp-table" aria-label="14-shift garment order and physical stock reconciliation table">
+                <thead>
+                  <tr>
+                    <th>Shift</th>
+                    <th>Date</th>
+                    <th>CDR-SEC-A</th>
+                    <th>CDR-SEC-B</th>
+                    <th>Chat Dups</th>
+                    <th>Nameless Held</th>
+                    <th>Returns</th>
+                    <th>Verified Excel</th>
+                    <th>Physical Stock</th>
+                    <th>Variance</th>
+                  </tr>
+                </thead>
+                <tbody id="tableStockBody"></tbody>
+              </table>
+            </div>
+
+            <div class="console-footer">
+              <div>
+                <span class="badge badge-amber" style="margin-bottom:0.35rem;">Practice / Sanitized Dataset</span>
+                <span class="dataset-footnote">Representative operational dataset built to demonstrate MS Excel and operational reporting workflow.</span>
+              </div>
+              <a class="btn btn-primary" href="assets/excel/Shift_Close_Order_Stock_Reconciliation.xlsx" download>
+                Download Shift_Close_Order_Stock_Reconciliation.xlsx &darr;
+              </a>
+            </div>
+          </div>
+
+          <!-- PANE 02: DISPATCH CUTOFF & RETUR -->
+          <div class="console-pane" id="pane-dispatch" role="tabpanel" aria-labelledby="tab-btn-dispatch">
+            <div class="telemetry-kpis">
+              <div class="t-kpi">
+                <span class="k">14-Day Manifest Matched</span>
+                <span class="v cyan" id="kpiDispTotal">521 parcels</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Wave On-Time Cutoff %</span>
+                <span class="v emerald" id="kpiDispCutoff">96.4% (27 / 28)</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Resolved via Follow-Up</span>
+                <span class="v amber" id="kpiDispFollow">68 delivered</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Separated Retur Logged</span>
+                <span class="v" id="kpiDispRetur">13 Unknown / 12 Vacant</span>
+              </div>
+            </div>
+
+            <div class="formula-bar">
+              <span class="formula-meta">Workbook Formula (<code>Daily_Dispatch_Cutoff_Retur_Tracker.xlsx</code> &rarr; <code>Dispatch &amp; Retur Summary</code>):</span>
+              <code>=IF(COUNTIF('Parcel Manifest Log'!$B$6:$B$33,B8)=0,0,J8/COUNTIF('Parcel Manifest Log'!$B$6:$B$33,B8))   |   Zero-Safe Delivery %: =IF(C8=0,0,(F8+G8)/C8)</code>
+            </div>
+
+            <div class="chart-grid-two">
+              <div class="chart-box">
+                <div class="chart-box-hdr">
+                  <span class="chart-box-title">14-Day Parcel Outcomes &amp; Wave On-Time Cutoff %</span>
+                  <span class="badge badge-amber">Practice / Sanitized Dataset</span>
+                </div>
+                <div class="canvas-holder">
+                  <canvas id="chartDispatchMain"></canvas>
+                </div>
+              </div>
+              <div class="chart-box">
+                <div class="chart-box-hdr">
+                  <span class="chart-box-title">Follow-Up Saves vs. Separated Retur Root Causes</span>
+                  <span class="badge badge-cyan">Unknown Addr vs. Vacant House</span>
+                </div>
+                <div class="canvas-holder">
+                  <canvas id="chartReturCauses"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="bp-table" aria-label="14-day parcel dispatch cutoff and retur breakdown table">
+                <thead>
+                  <tr>
+                    <th>Day</th>
+                    <th>Date</th>
+                    <th>Manifest</th>
+                    <th>Physical Bag</th>
+                    <th>Delivered Direct</th>
+                    <th>Resolved Follow-Up</th>
+                    <th>Unknown Addr (Courier)</th>
+                    <th>Vacant House (Multi-Day)</th>
+                    <th>Cutoff %</th>
+                  </tr>
+                </thead>
+                <tbody id="tableDispatchBody"></tbody>
+              </table>
+            </div>
+
+            <div class="console-footer">
+              <div>
+                <span class="badge badge-amber" style="margin-bottom:0.35rem;">Practice / Sanitized Dataset</span>
+                <span class="dataset-footnote">Representative operational dataset built to demonstrate MS Excel and operational reporting workflow.</span>
+              </div>
+              <a class="btn btn-primary" href="assets/excel/Daily_Dispatch_Cutoff_Retur_Tracker.xlsx" download>
+                Download Daily_Dispatch_Cutoff_Retur_Tracker.xlsx &darr;
+              </a>
+            </div>
+          </div>
+
+          <!-- PANE 03: 16-STAFF SHIFT & SLA -->
+          <div class="console-pane" id="pane-shift" role="tabpanel" aria-labelledby="tab-btn-shift">
+            <div class="telemetry-kpis">
+              <div class="t-kpi">
+                <span class="k">Effective Shift Coverage</span>
+                <span class="v emerald">100.0% (16 / 16)</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Active vs. Peer Covered</span>
+                <span class="v cyan">11 Active / 5 Covered</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Impact Triage Split</span>
+                <span class="v amber">5 Major / 11 Minor</span>
+              </div>
+              <div class="t-kpi">
+                <span class="k">Incident Target SLA Met</span>
+                <span class="v emerald">100.0% (16 / 16)</span>
+              </div>
+            </div>
+
+            <div class="formula-bar">
+              <span class="formula-meta">Workbook Formula (<code>Staff_Shift_Handoff_Incident_SLA_Board.xlsx</code> &rarr; <code>Shift Coverage &amp; Triage</code> + <code>Jobdesk &amp; Incident Log</code>):</span>
+              <code>=IF(D8="Active","ON SHIFT",IF(E8&lt;&gt;"","PEER COVERED","UNCOVERED GAP"))   |   Effective Cover %: =IF(B26=0,0,(C26+F26)/B26)</code>
+            </div>
+
+            <div class="chart-grid-two">
+              <div class="chart-box">
+                <div class="chart-box-hdr">
+                  <span class="chart-box-title">Jobdesk Shift Capacity: Direct Active vs. Cooperative Peer Cover</span>
+                  <span class="badge badge-amber">Practice / Sanitized Dataset</span>
+                </div>
+                <div class="canvas-holder">
+                  <canvas id="chartShiftCapacity"></canvas>
+                </div>
+              </div>
+              <div class="chart-box triage-filter-box">
+                <div>
+                  <div class="chart-box-hdr">
+                    <span class="chart-box-title">Filterable Incident Triage Controls</span>
+                    <span class="badge badge-emerald">0 SLA Breaches</span>
+                  </div>
+                  <p class="triage-filter-desc">
+                    Filter the 16 logged incidents below by impact routing rule: Major-Impact cases route directly to Head Admin (<code>&lt;= 15 min</code> target) while Minor-Impact cases route to on-shift staff and peer covers (<code>&lt;= 45 min</code> target).
+                  </p>
+                  <div class="filter-group" role="group" aria-label="Filter incidents by impact routing">
+                    <button type="button" class="filter-btn is-active" aria-pressed="true" data-inc-filter="ALL">All Incidents (16)</button>
+                    <button type="button" class="filter-btn" aria-pressed="false" data-inc-filter="Major Impact">Major Impact &rarr; Head Admin (5)</button>
+                    <button type="button" class="filter-btn" aria-pressed="false" data-inc-filter="Minor Impact">Minor Impact &rarr; Staff + Peer (11)</button>
+                  </div>
+                </div>
+                <div class="honesty-box" style="margin-bottom:0; margin-top:0.85rem;">
+                  <span class="honesty-kicker">Zero-Gap Peer Coverage Check</span>
+                  Every scheduled off day (<code>STF-03</code>, <code>STF-10</code>, <code>STF-15</code>) and inactivity flag (<code>STF-08</code>, <code>STF-16</code>) pairs with an active peer inside the same jobdesk stream so queue handoffs stay continuous.
+                </div>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="bp-table" aria-label="16-incident triage SLA table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Date &amp; Shift</th>
+                    <th>Jobdesk</th>
+                    <th>Tier</th>
+                    <th>Sanitized Summary</th>
+                    <th>Triage Routing</th>
+                    <th>Handler</th>
+                    <th>Response / SLA</th>
+                  </tr>
+                </thead>
+                <tbody id="tableIncidentBody"></tbody>
+              </table>
+            </div>
+
+            <div class="console-footer">
+              <div>
+                <span class="badge badge-amber" style="margin-bottom:0.35rem;">Practice / Sanitized Dataset</span>
+                <span class="dataset-footnote">Representative operational dataset built to demonstrate MS Excel and operational reporting workflow.</span>
+              </div>
+              <a class="btn btn-primary" href="assets/excel/Staff_Shift_Handoff_Incident_SLA_Board.xlsx" download>
+                Download Staff_Shift_Handoff_Incident_SLA_Board.xlsx &darr;
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Python CSV Batch Helper Card -->
+        <article class="bp-card csv-helper-card" aria-labelledby="csv-helper-heading">
+          <div class="csv-helper-left">
+            <div class="csv-helper-top">
+              <span class="badge badge-cyan">Compact Ops Script &middot; 0.0005s Runtime</span>
+              <span class="mono csv-lang-tag">Python 3 &middot; Standard Library</span>
+            </div>
+            <h3 class="csv-helper-title" id="csv-helper-heading">
+              <code>project_csv_cleaner.py</code> &rarr; <code>ringkasan.txt</code> (<code>0.0005s</code>)
+            </h3>
+            <p class="case-prose" style="margin-bottom:0.85rem;">
+              When raw item exports arrive with extra spaces, mixed uppercase/lowercase labels, and text quantities like <code>" 24 pcs "</code>, I run this compact single-pass Python batch script to clean the rows and write category totals into <code>ringkasan.txt</code> before importing into MS Excel.
+            </p>
+            <a class="btn btn-outline" href="https://github.com/elektraeliviana/AI-Engineering-Journey" target="_blank" rel="noopener noreferrer">
+              View Script on GitHub &nearr;
+            </a>
+          </div>
+
+          <div class="csv-helper-right">
+            <div class="code-pipeline-box">
+              <div class="code-line cmd">$ python project_csv_cleaner.py</div>
+              <div class="code-line">01 &middot; Trims leading and trailing whitespace across item rows</div>
+              <div class="code-line">02 &middot; Normalizes inconsistent SKU and item text casing</div>
+              <div class="code-line">03 &middot; Parses clean integer counts from raw <code>"pcs"</code> strings</div>
+              <div class="code-line ok">04 &middot; Writes verified category totals &rarr; <code>ringkasan.txt</code> (0.0005s)</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 06: EDUCATION, 6 VERIFIED CREDENTIALS, RELOCATION & CONTACT
+         ====================================================================== -->
+    <section class="bp-section" id="credentials" data-nav="credentials" aria-labelledby="sec06-title">
+      <div class="container">
+        <div class="sec-header">
+          <div>
+            <div class="sec-eyebrow">SECTION 06 &middot; ACADEMIC FOUNDATION, CREDENTIALS &amp; DIRECT CONTACT</div>
+            <h2 class="sec-title" id="sec06-title">Formal Education, 6 Verified Credentials &amp; Relocation Matrix</h2>
+            <p class="sec-desc">
+              Based in Bandung and ready for immediate on-site floor, warehouse, drop-point, or remote 24/7 rotating shift onboarding.
+            </p>
+          </div>
+          <span class="badge badge-emerald">Immediate Shift &amp; Relocation Availability</span>
+        </div>
+
+        <!-- Formal Education (2-Column Grid) -->
+        <div class="edu-grid">
+          <article class="bp-card edu-card">
+            <div class="edu-kicker">UNDERGRADUATE DEGREE &middot; 2024 - 2026</div>
+            <h3 class="edu-title">Bachelor of Arts (S.Ag.) - Quranic Studies &amp; Tafsir</h3>
+            <div class="edu-meta">Institut Agama Islam Persis (IAIPI) Bandung &middot; GPA 3.54 / 4.00</div>
+            <p class="edu-desc">
+              Coursework in Research Methodology, Statistics, Entrepreneurship, and English Discourse, completed alongside remote 24/7 shift supervision and garment floor internship work.
+            </p>
+          </article>
+
+          <article class="bp-card edu-card">
+            <div class="edu-kicker">DIPLOMA PROGRAM &middot; 2021 - 2024</div>
+            <h3 class="edu-title">Diploma 2 (D2) - Arabic Language &amp; Literature</h3>
+            <div class="edu-meta">Ma'had Al-Imarat Bandung &middot; Final Grade 72.06</div>
+            <p class="edu-desc">
+              Full Arabic-medium instruction in grammar, structured text analysis, memorization, and a graduation paper, completed while working 21 months at J&amp;T Express.
+            </p>
+          </article>
+        </div>
+
+        <!-- 6 Verified Credentials (Balanced 2x3 Grid) -->
+        <div class="sub-block-hdr">
+          <h3 class="sub-block-title">6 Verified Operational, Data &amp; Technical Credentials</h3>
+          <span class="mono sub-block-meta">C2 English &middot; 100 WPM &middot; RevoU DAMC &amp; CCSE &middot; Kaggle Python &middot; MS Foundry</span>
+        </div>
+
+        <div class="cred-grid-six" aria-label="6 verified operations credentials">
+          <article class="bp-card cred-card">
+            <div class="cred-top">
+              <span class="cred-num">01 &middot; ENGLISH PROFICIENCY</span>
+              <a class="cred-verify-link" href="https://cert.efset.org/yFmbSW" target="_blank" rel="noopener noreferrer">Verify Certificate &nearr;</a>
+            </div>
+            <h4 class="cred-name">EF SET English Certificate - C2 Proficient (71/100)</h4>
+            <div class="cred-issuer">EF Education First &middot; Nov 2026</div>
+            <div class="cred-detail">Speaking 81 (C2) | Reading 80 (C2) | Listening 63 (C1) | Writing 59 (B2)</div>
+          </article>
+
+          <article class="bp-card cred-card">
+            <div class="cred-top">
+              <span class="cred-num">02 &middot; KEYBOARD THROUGHPUT</span>
+              <span class="badge badge-emerald">98% Accuracy</span>
+            </div>
+            <h4 class="cred-name">Certified Touch-Typing - 100 WPM</h4>
+            <div class="cred-issuer">Typing.com &middot; Aug 2026</div>
+            <div class="cred-detail">High-speed daily order entry, manifest reconciliation, and live shift logging</div>
+          </article>
+
+          <article class="bp-card cred-card">
+            <div class="cred-top">
+              <span class="cred-num">03 &middot; DATA ANALYTICS</span>
+              <span class="badge badge-cyan">Completion</span>
+            </div>
+            <h4 class="cred-name">Data Analytics Mini Course (DAMC)</h4>
+            <div class="cred-issuer">RevoU (PT Revolusi Cita Edukasi) &middot; Dec 11, 2026</div>
+            <div class="cred-detail">Credential ID: <code>DAMC-071226-01-1-00112</code></div>
+          </article>
+
+          <article class="bp-card cred-card">
+            <div class="cred-top">
+              <span class="cred-num">04 &middot; SOFTWARE &amp; CODING CAMP</span>
+              <span class="badge badge-cyan">Attendance</span>
+            </div>
+            <h4 class="cred-name">Coding Camp (CCSE) - Certificate of Attendance</h4>
+            <div class="cred-issuer">RevoU (PT Revolusi Cita Edukasi) &middot; Dec 11, 2026</div>
+            <div class="cred-detail">Credential ID: <code>CCSE-071226-01-1-00013</code></div>
+          </article>
+
+          <article class="bp-card cred-card">
+            <div class="cred-top">
+              <span class="cred-num">05 &middot; SCRIPT AUTOMATION</span>
+              <span class="badge badge-amber">Kaggle Learn</span>
+            </div>
+            <h4 class="cred-name">Python Programming</h4>
+            <div class="cred-issuer">Kaggle Learn &middot; Nov 2026</div>
+            <div class="cred-detail">Applied to single-pass CSV batch whitespace, text casing, and unit cleanup</div>
+          </article>
+
+          <article class="bp-card cred-card">
+            <div class="cred-top">
+              <span class="cred-num">06 &middot; MICROSOFT APPLIED SKILLS</span>
+              <span class="badge badge-emerald">Verified ID</span>
+            </div>
+            <h4 class="cred-name">Developing Agents in Microsoft Foundry</h4>
+            <div class="cred-issuer">Microsoft &middot; Nov 2026</div>
+            <div class="cred-detail">Credential ID: <code>393C6DE4752CBF84</code></div>
+          </article>
+        </div>
+
+        <!-- Relocation Corridors & Shift Matrix -->
+        <div class="sub-block-hdr">
+          <h3 class="sub-block-title">Industrial Corridors &amp; Shift Coverage Readiness</h3>
+          <span class="mono sub-block-meta">Indonesian &amp; Sundanese (Native) &middot; English (C2) &middot; Arabic (Intermediate Reading)</span>
+        </div>
+
+        <div class="corridor-grid">
+          <div class="bp-card corridor-card">
+            <span class="corridor-tag emerald">HOME BASE &middot; IMMEDIATE</span>
+            <h4 class="corridor-name">Bandung &amp; Greater Bandung</h4>
+            <p class="corridor-desc">Based in Kota/Kab. Bandung; available immediately for on-site warehouse, garment floor, or branch shifts.</p>
+          </div>
+          <div class="bp-card corridor-card">
+            <span class="corridor-tag cyan">INDUSTRIAL CORRIDOR</span>
+            <h4 class="corridor-name">Bekasi / Cikarang &amp; Karawang</h4>
+            <p class="corridor-desc">Ready to relocate for manufacturing, production admin, inventory control, and 3PL logistics hubs.</p>
+          </div>
+          <div class="bp-card corridor-card">
+            <span class="corridor-tag amber">METRO LOGISTICS HUB</span>
+            <h4 class="corridor-name">Tangerang &amp; Jabodetabek</h4>
+            <p class="corridor-desc">Open to relocation for express parcel drop points, regional distribution centers, and branch operations.</p>
+          </div>
+          <div class="bp-card corridor-card">
+            <span class="corridor-tag emerald">24/7 ROTATING SHIFTS</span>
+            <h4 class="corridor-name">Remote / International Ops</h4>
+            <p class="corridor-desc">2.5+ years leading a 16-staff 24/7 remote team with EF SET C2 English (71/100) and written shift handoffs.</p>
+          </div>
+        </div>
+
+        <!-- Direct Contact & Document Downloads Strip -->
+        <div class="contact-strip" aria-label="Direct contact channels and downloadable portfolio files">
+          <a class="contact-card" href="mailto:luthfifauzan353@gmail.com">
+            <span class="contact-k">01 &middot; EMAIL</span>
+            <span class="contact-v">luthfifauzan353@gmail.com</span>
+          </a>
+          <a class="contact-card" href="https://wa.me/6281235618410" target="_blank" rel="noopener noreferrer">
+            <span class="contact-k">02 &middot; WHATSAPP</span>
+            <span class="contact-v">+62 812-3561-8410 &nearr;</span>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/luthfifauzan1" target="_blank" rel="noopener noreferrer">
+            <span class="contact-k">03 &middot; LINKEDIN</span>
+            <span class="contact-v">linkedin.com/in/luthfifauzan1 &nearr;</span>
+          </a>
+          <a class="contact-card" href="assets/CV-Luthfi-Fauzan-Operations.pdf" target="_blank" rel="noopener noreferrer">
+            <span class="contact-k">04 &middot; OPERATIONS CV</span>
+            <span class="contact-v">CV-Luthfi-Fauzan-Operations.pdf &nearr;</span>
+          </a>
+          <a class="contact-card highlight" href="assets/Portfolio-Operations-Luthfi-Fauzan.pdf" download>
+            <span class="contact-k">05 &middot; 16:9 COMPANION DECK</span>
+            <span class="contact-v">10-Slide Operations PDF &darr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bp-footer">
+    <div class="container bp-footer-inner">
+      <span>Luthfi Fauzan &middot; Operations &amp; Logistics Workflow Playbook V3.0</span>
+      <div class="bp-footer-links">
+        <a href="https://luthfi-fauzan-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">&larr; Main Portfolio Hub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://luthfi-fauzan-portfolio.vercel.app/portfolio-dossier/" target="_blank" rel="noopener noreferrer">Ops &amp; Admin Dossier &nearr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

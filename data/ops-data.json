@@ -1,0 +1,1239 @@
+{
+  "meta": {
+    "owner": "Luthfi Fauzan",
+    "track": "Operations Portfolio V2.0",
+    "location": "Bandung, West Java, Indonesia (Open to Relocation: Bekasi/Cikarang, Karawang, Tangerang, Jabodetabek & Remote)",
+    "practiceBadge": "Practice / Sanitized Dataset",
+    "sanitizedBadge": "Sanitized Structure · Names Redacted",
+    "footnote": "Representative operational dataset built to demonstrate MS Excel and operational reporting workflow.",
+    "links": {
+      "mainHub": "https://luthfi-fauzan-portfolio.vercel.app",
+      "dossier": "https://luthfi-fauzan-portfolio.vercel.app/portfolio-dossier/",
+      "email": "mailto:luthfifauzan353@gmail.com",
+      "whatsapp": "https://wa.me/6281235618410",
+      "linkedin": "https://www.linkedin.com/in/luthfifauzan1",
+      "githubHelper": "https://github.com/elektraeliviana/AI-Engineering-Journey",
+      "efset": "https://cert.efset.org/yFmbSW"
+    }
+  },
+  "bottlenecks": [
+    {
+      "id": "jamil-gate",
+      "sector": "Garment Floor & Stock Match",
+      "context": "Jamil Industry · 50-100 Daily Orders · 6-Person Team",
+      "before": {
+        "stateLabel": "Uncontrolled Floor Intake",
+        "headline": "Chat duplicates, nameless custom garments, and mistimed name-print handoffs stall packing",
+        "symptoms": [
+          "Buyers submit custom garment orders without specifying the name text to print, leaving packed pieces stuck between tables.",
+          "Repeated buyer chat messages create duplicate rows before floor staff check raw blank garment counts.",
+          "Custom name printing gets requested before packaging or material prep is actually ready, causing end-of-shift stock mismatches."
+        ],
+        "deltaTag": "RISK: DUPLICATE PRODUCTION & END-OF-SHIFT STOCK DRIFT"
+      },
+      "after": {
+        "stateLabel": "With Shift Verification Gate",
+        "headline": "MS Excel pre-shift intake check + direct floor material & custom name-print handoff",
+        "actions": [
+          "I hold nameless custom orders at intake, remove chat-flagged duplicates in MS Excel, and send standardized MS Word confirmation templates.",
+          "I check material readiness directly with the 6-person floor team and coordinate custom name printing right after packaging or batch prep.",
+          "I type verified customer names onto CDR-SEC-A and CDR-SEC-B label files in CorelDraw and match MS Excel totals against physical stock at shift close."
+        ],
+        "deltaTag": "VERIFIED RESULT: 50-100 DAILY ORDERS · 0 ORDER DISCREPANCIES"
+      }
+    },
+    {
+      "id": "jnt-gate",
+      "sector": "Express Parcel Dispatch & Retur",
+      "context": "J&T Express · 20-50 Daily Parcels · 21 Months",
+      "before": {
+        "stateLabel": "Uncontrolled Dispatch & Field Route",
+        "headline": "Unverified bag counts miss dispatch cutoffs while unknown-address and vacant-house parcels pile up",
+        "symptoms": [
+          "Mismatch between printed waybill manifests and physical parcel bags threatens daily drop-point dispatch cutoffs.",
+          "Couriers return from routes with parcels whose street or RT/RW address remains unknown without clean retur documentation.",
+          "Sprinters hit clusters of multiple parcels with unknown addresses plus vacant houses where nobody is home for days."
+        ],
+        "deltaTag": "RISK: MISSED DISPATCH CUTOFFS & UNLOGGED RETUR BACKLOG"
+      },
+      "after": {
+        "stateLabel": "With Shift Verification Gate",
+        "headline": "Pre-cutoff manifest-to-parcel count + separated retur logging & multi-day recipient follow-up",
+        "actions": [
+          "I reconcile printed waybill manifests against physical parcel counts before leaving the drop-point so waves meet daily dispatch cutoffs.",
+          "In drop-point admin support, I write up and log retur cleanly whenever a delivery address remains unknown to the courier.",
+          "On Sprinter routes, I run persistent recipient call/chat follow-up across multi-day vacant-house clusters and reconcile every handback parcel at shift close."
+        ],
+        "deltaTag": "VERIFIED RESULT: 20-50 PARCELS/DAY · 21 MOS ON-SCHEDULE DISPATCH"
+      }
+    },
+    {
+      "id": "caveine-gate",
+      "sector": "24/7 Shift Supervision & Triage",
+      "context": "Empire of Caveine · 40,000+ Members · 16 Staff",
+      "before": {
+        "stateLabel": "Uncontrolled 24/7 Shift Roster",
+        "headline": "Silent staff off days and unrouted incident spikes leave 24/7 queues uncovered",
+        "symptoms": [
+          "Subordinate staff take off days or go inactive without reassigned task lists, creating blind spots across 24/7 channels.",
+          "Routine minor disputes and high-risk raids compete in the same queue without impact triage.",
+          "Rule-challengers test policy edge cases when sanctions are not anchored to written rulebook articles."
+        ],
+        "deltaTag": "RISK: UNCOVERED SHIFT GAPS & ESCALATED DISPUTES"
+      },
+      "after": {
+        "stateLabel": "With Shift Verification Gate",
+        "headline": "Written multi-jobdesk task lists, cooperative peer cover, and Major vs. Minor Impact routing",
+        "actions": [
+          "I write clear task lists across multiple jobdesks in MS Excel, track staff off days and inactivity, and pair peers to cover open shifts.",
+          "I separate incidents by impact: I handle Major-Impact cases directly and route Minor-Impact work to on-shift staff and peer covers.",
+          "I maintain, amend, and enforce all 81 pages of the leadership-authored rulebook (Golongan I-VI) with MS Word SWOT and conflict records."
+        ],
+        "deltaTag": "VERIFIED RESULT: 16 STAFF · 2.5+ YEARS · 0 MAJOR ESCALATIONS"
+      }
+    }
+  ],
+  "jamilCaseTable": [
+    {
+      "caseType": "Nameless Custom Order",
+      "floorTrigger": "Order paid for custom jersey/garment, buyer omitted custom name string",
+      "controlAction": "Held row in MS Excel before name-print batch; sent MS Word template prompt to confirm exact spelling",
+      "shiftOutcome": "Released to CorelDraw name-typing only after written confirmation (0 misprints)"
+    },
+    {
+      "caseType": "Chat-Flagged Duplicate",
+      "floorTrigger": "Buyer or admin chat forwarded the same garment order twice across shift messages",
+      "controlAction": "Cross-checked phone/order ID in MS Excel intake log and flagged duplicate row prior to blank pull",
+      "shiftOutcome": "Prevented double stock pull across the 6-person warehouse & production team"
+    },
+    {
+      "caseType": "Packaging -> Name-Print Handoff",
+      "floorTrigger": "Floor team finished batch prep/packaging and needed custom label text ready for heat press",
+      "controlAction": "Checked material readiness directly with staff, then typed customer names onto CDR-SEC-A / CDR-SEC-B files",
+      "shiftOutcome": "Smooth floor handoff; CorelDraw used strictly for typing customer names onto label files"
+    },
+    {
+      "caseType": "Post-Order Return Request",
+      "floorTrigger": "Buyer requested size/item return after order entry",
+      "controlAction": "Logged return status via standardized MS Word reply template and adjusted daily physical bin check",
+      "shiftOutcome": "End-of-shift MS Excel order count matched physical stock with 0 discrepancies"
+    }
+  ],
+  "jntCaseTable": [
+    {
+      "caseType": "Pre-Dispatch Manifest Check",
+      "groundTrigger": "Morning/afternoon wave bags loaded under tight daily dispatch cutoff clock",
+      "controlAction": "Counted physical parcels bag-by-bag against printed courier waybill manifest at drop-point",
+      "shiftOutcome": "Caught sorting misroutes prior to departure and met daily dispatch cutoffs"
+    },
+    {
+      "caseType": "Courier-Unknown Address Retur",
+      "groundTrigger": "Field courier returned parcel whose incomplete street/alley address remained unknown on route",
+      "controlAction": "As drop-point admin support, verified attempt notes and wrote up formal retur entry in drop-point log",
+      "shiftOutcome": "Clean retur status recorded before shift close with zero unaccounted waybills"
+    },
+    {
+      "caseType": "Unknown Address + Multi-Day Vacant House Cluster",
+      "groundTrigger": "Multiple Sprinter parcels in one zone had unclear addresses plus houses with no people inside for days",
+      "controlAction": "Grouped cluster by RT/RW, contacted recipients/neighbors by phone & WhatsApp, timed re-delivery windows",
+      "shiftOutcome": "Converted reachable holds into completed deliveries; logged remaining multi-day holds cleanly at handback"
+    }
+  ],
+  "stockReconciliation": {
+    "workbookFile": "assets/excel/Shift_Close_Order_Stock_Reconciliation.xlsx",
+    "tabs": [
+      "Shift Close Summary",
+      "Daily Order Ledger"
+    ],
+    "kpis": {
+      "totalShifts": 14,
+      "dailyRange": "56 - 98 raw / 54 - 91 net",
+      "totalRawIntake": 1077,
+      "totalVerifiedOrders": 1027,
+      "totalPhysicalCount": 1027,
+      "duplicatesCaught": 28,
+      "namelessCustomHeld": 22,
+      "returnRequestsLogged": 14,
+      "netVariance": 0
+    },
+    "formulas": [
+      "=SUMIFS('Daily Order Ledger'!$H$6:$H$33,'Daily Order Ledger'!$B$6:$B$33,B8,'Daily Order Ledger'!$C$6:$C$33,\"CDR-SEC-A\")",
+      "=J8-I8  /* Variance (=Physical - Excel) */",
+      "=IF(COUNTIFS('Daily Order Ledger'!$B$6:$B$33,B8,'Daily Order Ledger'!$K$6:$K$33,\"<>0\")=0,\"MATCHED (0 DISCREPANCY)\",\"RECOUNT REQUIRED\")"
+    ],
+    "daily": [
+      {
+        "shiftNo": "S-01",
+        "date": "2025-06-16",
+        "label": "Jun 16",
+        "secAQty": 36,
+        "secBQty": 26,
+        "rawIntake": 64,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 1,
+        "returnRequests": 1,
+        "verifiedExcelQty": 62,
+        "physicalCount": 62,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-02",
+        "date": "2025-06-17",
+        "label": "Jun 17",
+        "secAQty": 41,
+        "secBQty": 30,
+        "rawIntake": 75,
+        "duplicatesRemoved": 3,
+        "namelessHeld": 1,
+        "returnRequests": 1,
+        "verifiedExcelQty": 71,
+        "physicalCount": 71,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-03",
+        "date": "2025-06-18",
+        "label": "Jun 18",
+        "secAQty": 33,
+        "secBQty": 21,
+        "rawIntake": 56,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 1,
+        "returnRequests": 0,
+        "verifiedExcelQty": 54,
+        "physicalCount": 54,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-04",
+        "date": "2025-06-19",
+        "label": "Jun 19",
+        "secAQty": 47,
+        "secBQty": 35,
+        "rawIntake": 88,
+        "duplicatesRemoved": 3,
+        "namelessHeld": 3,
+        "returnRequests": 1,
+        "verifiedExcelQty": 82,
+        "physicalCount": 82,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-05",
+        "date": "2025-06-20",
+        "label": "Jun 20",
+        "secAQty": 41,
+        "secBQty": 28,
+        "rawIntake": 71,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 1,
+        "returnRequests": 1,
+        "verifiedExcelQty": 69,
+        "physicalCount": 69,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-06",
+        "date": "2025-06-21",
+        "label": "Jun 21",
+        "secAQty": 52,
+        "secBQty": 37,
+        "rawIntake": 95,
+        "duplicatesRemoved": 4,
+        "namelessHeld": 2,
+        "returnRequests": 2,
+        "verifiedExcelQty": 89,
+        "physicalCount": 89,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-07",
+        "date": "2025-06-23",
+        "label": "Jun 23",
+        "secAQty": 34,
+        "secBQty": 24,
+        "rawIntake": 60,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 1,
+        "returnRequests": 0,
+        "verifiedExcelQty": 58,
+        "physicalCount": 58,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-08",
+        "date": "2025-06-24",
+        "label": "Jun 24",
+        "secAQty": 44,
+        "secBQty": 32,
+        "rawIntake": 80,
+        "duplicatesRemoved": 2,
+        "namelessHeld": 2,
+        "returnRequests": 2,
+        "verifiedExcelQty": 76,
+        "physicalCount": 76,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-09",
+        "date": "2025-06-25",
+        "label": "Jun 25",
+        "secAQty": 39,
+        "secBQty": 26,
+        "rawIntake": 68,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 2,
+        "returnRequests": 0,
+        "verifiedExcelQty": 65,
+        "physicalCount": 65,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-10",
+        "date": "2025-06-26",
+        "label": "Jun 26",
+        "secAQty": 50,
+        "secBQty": 35,
+        "rawIntake": 89,
+        "duplicatesRemoved": 3,
+        "namelessHeld": 1,
+        "returnRequests": 2,
+        "verifiedExcelQty": 85,
+        "physicalCount": 85,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-11",
+        "date": "2025-06-27",
+        "label": "Jun 27",
+        "secAQty": 44,
+        "secBQty": 31,
+        "rawIntake": 77,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 1,
+        "returnRequests": 0,
+        "verifiedExcelQty": 75,
+        "physicalCount": 75,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-12",
+        "date": "2025-06-28",
+        "label": "Jun 28",
+        "secAQty": 54,
+        "secBQty": 37,
+        "rawIntake": 98,
+        "duplicatesRemoved": 4,
+        "namelessHeld": 3,
+        "returnRequests": 2,
+        "verifiedExcelQty": 91,
+        "physicalCount": 91,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-13",
+        "date": "2025-06-30",
+        "label": "Jun 30",
+        "secAQty": 47,
+        "secBQty": 33,
+        "rawIntake": 83,
+        "duplicatesRemoved": 2,
+        "namelessHeld": 1,
+        "returnRequests": 1,
+        "verifiedExcelQty": 80,
+        "physicalCount": 80,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      },
+      {
+        "shiftNo": "S-14",
+        "date": "2025-07-01",
+        "label": "Jul 01",
+        "secAQty": 41,
+        "secBQty": 29,
+        "rawIntake": 73,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 2,
+        "returnRequests": 1,
+        "verifiedExcelQty": 70,
+        "physicalCount": 70,
+        "variance": 0,
+        "status": "MATCHED (0 DISCREPANCY)"
+      }
+    ],
+    "ledgerSample": [
+      {
+        "batchId": "JML-01-A",
+        "date": "2025-06-16",
+        "section": "CDR-SEC-A",
+        "rawIntake": 38,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 1,
+        "returnRequests": 0,
+        "verifiedExcelQty": 36,
+        "handoffNote": "Cotton batch checked -> names typed",
+        "physicalCount": 36,
+        "variance": 0
+      },
+      {
+        "batchId": "JML-01-B",
+        "date": "2025-06-16",
+        "section": "CDR-SEC-B",
+        "rawIntake": 26,
+        "duplicatesRemoved": 0,
+        "namelessHeld": 0,
+        "returnRequests": 1,
+        "verifiedExcelQty": 26,
+        "handoffNote": "Collar tag check -> names typed",
+        "physicalCount": 26,
+        "variance": 0
+      },
+      {
+        "batchId": "JML-02-A",
+        "date": "2025-06-17",
+        "section": "CDR-SEC-A",
+        "rawIntake": 44,
+        "duplicatesRemoved": 2,
+        "namelessHeld": 1,
+        "returnRequests": 1,
+        "verifiedExcelQty": 41,
+        "handoffNote": "Poly-rib stock verified -> names typed",
+        "physicalCount": 41,
+        "variance": 0
+      },
+      {
+        "batchId": "JML-02-B",
+        "date": "2025-06-17",
+        "section": "CDR-SEC-B",
+        "rawIntake": 31,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 0,
+        "returnRequests": 0,
+        "verifiedExcelQty": 30,
+        "handoffNote": "Sleeve label batch -> names typed",
+        "physicalCount": 30,
+        "variance": 0
+      },
+      {
+        "batchId": "JML-03-A",
+        "date": "2025-06-18",
+        "section": "CDR-SEC-A",
+        "rawIntake": 34,
+        "duplicatesRemoved": 0,
+        "namelessHeld": 1,
+        "returnRequests": 0,
+        "verifiedExcelQty": 33,
+        "handoffNote": "Material roll confirmed -> names typed",
+        "physicalCount": 33,
+        "variance": 0
+      },
+      {
+        "batchId": "JML-03-B",
+        "date": "2025-06-18",
+        "section": "CDR-SEC-B",
+        "rawIntake": 22,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 0,
+        "returnRequests": 0,
+        "verifiedExcelQty": 21,
+        "handoffNote": "Back-neck tags -> names typed",
+        "physicalCount": 21,
+        "variance": 0
+      },
+      {
+        "batchId": "JML-04-A",
+        "date": "2025-06-19",
+        "section": "CDR-SEC-A",
+        "rawIntake": 51,
+        "duplicatesRemoved": 2,
+        "namelessHeld": 2,
+        "returnRequests": 1,
+        "verifiedExcelQty": 47,
+        "handoffNote": "Peak batch packed -> names typed",
+        "physicalCount": 47,
+        "variance": 0
+      },
+      {
+        "batchId": "JML-04-B",
+        "date": "2025-06-19",
+        "section": "CDR-SEC-B",
+        "rawIntake": 37,
+        "duplicatesRemoved": 1,
+        "namelessHeld": 1,
+        "returnRequests": 0,
+        "verifiedExcelQty": 35,
+        "handoffNote": "Dual-size tags -> names typed",
+        "physicalCount": 35,
+        "variance": 0
+      }
+    ]
+  },
+  "dispatchRetur": {
+    "workbookFile": "assets/excel/Daily_Dispatch_Cutoff_Retur_Tracker.xlsx",
+    "tabs": [
+      "Dispatch & Retur Summary",
+      "Parcel Manifest Log"
+    ],
+    "kpis": {
+      "totalDays": 14,
+      "dailyRange": "27 - 48 parcels/day",
+      "totalManifestParcels": 521,
+      "totalPhysicalBagCount": 521,
+      "manifestVariance": 0,
+      "deliveredDirect": 428,
+      "resolvedViaFollowUp": 68,
+      "unknownAddressRetur": 13,
+      "vacantHouseRetur": 12,
+      "onTimeWaves": "27 / 28",
+      "onTimeCutoffPct": 96.4,
+      "deliverySuccessPct": 95.2
+    },
+    "formulas": [
+      "=SUMIFS('Parcel Manifest Log'!$I$6:$I$33,'Parcel Manifest Log'!$B$6:$B$33,B8)  /* Unknown Address (Courier) */",
+      "=IF(COUNTIF('Parcel Manifest Log'!$B$6:$B$33,B8)=0,0,J8/COUNTIF('Parcel Manifest Log'!$B$6:$B$33,B8))",
+      "=IF(C8=0,0,(F8+G8)/C8)  /* Zero-Safe Delivery Success % */"
+    ],
+    "daily": [
+      {
+        "dayNo": "DAY-01",
+        "date": "2024-02-19",
+        "label": "Feb 19",
+        "manifestCount": 32,
+        "physicalBagCount": 32,
+        "deliveredDirect": 27,
+        "resolvedViaFollowUp": 4,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 0,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 96.9
+      },
+      {
+        "dayNo": "DAY-02",
+        "date": "2024-02-20",
+        "label": "Feb 20",
+        "manifestCount": 38,
+        "physicalBagCount": 38,
+        "deliveredDirect": 31,
+        "resolvedViaFollowUp": 5,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 1,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 94.7
+      },
+      {
+        "dayNo": "DAY-03",
+        "date": "2024-02-21",
+        "label": "Feb 21",
+        "manifestCount": 27,
+        "physicalBagCount": 27,
+        "deliveredDirect": 23,
+        "resolvedViaFollowUp": 3,
+        "unknownAddressCourier": 0,
+        "vacantHouseMultiDay": 1,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 96.3
+      },
+      {
+        "dayNo": "DAY-04",
+        "date": "2024-02-22",
+        "label": "Feb 22",
+        "manifestCount": 43,
+        "physicalBagCount": 43,
+        "deliveredDirect": 34,
+        "resolvedViaFollowUp": 6,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 2,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 93.0
+      },
+      {
+        "dayNo": "DAY-05",
+        "date": "2024-02-23",
+        "label": "Feb 23",
+        "manifestCount": 35,
+        "physicalBagCount": 35,
+        "deliveredDirect": 30,
+        "resolvedViaFollowUp": 4,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 0,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 97.1
+      },
+      {
+        "dayNo": "DAY-06",
+        "date": "2024-02-24",
+        "label": "Feb 24",
+        "manifestCount": 48,
+        "physicalBagCount": 48,
+        "deliveredDirect": 37,
+        "resolvedViaFollowUp": 7,
+        "unknownAddressCourier": 2,
+        "vacantHouseMultiDay": 2,
+        "onTimeWaves": 1,
+        "onTimeCutoffPct": 50.0,
+        "deliverySuccessPct": 91.7
+      },
+      {
+        "dayNo": "DAY-07",
+        "date": "2024-02-26",
+        "label": "Feb 26",
+        "manifestCount": 30,
+        "physicalBagCount": 30,
+        "deliveredDirect": 26,
+        "resolvedViaFollowUp": 4,
+        "unknownAddressCourier": 0,
+        "vacantHouseMultiDay": 0,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 100.0
+      },
+      {
+        "dayNo": "DAY-08",
+        "date": "2024-02-27",
+        "label": "Feb 27",
+        "manifestCount": 40,
+        "physicalBagCount": 40,
+        "deliveredDirect": 33,
+        "resolvedViaFollowUp": 5,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 1,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 95.0
+      },
+      {
+        "dayNo": "DAY-09",
+        "date": "2024-02-28",
+        "label": "Feb 28",
+        "manifestCount": 35,
+        "physicalBagCount": 35,
+        "deliveredDirect": 29,
+        "resolvedViaFollowUp": 5,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 0,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 97.1
+      },
+      {
+        "dayNo": "DAY-10",
+        "date": "2024-02-29",
+        "label": "Feb 29",
+        "manifestCount": 45,
+        "physicalBagCount": 45,
+        "deliveredDirect": 36,
+        "resolvedViaFollowUp": 6,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 2,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 93.3
+      },
+      {
+        "dayNo": "DAY-11",
+        "date": "2024-03-01",
+        "label": "Mar 01",
+        "manifestCount": 32,
+        "physicalBagCount": 32,
+        "deliveredDirect": 27,
+        "resolvedViaFollowUp": 4,
+        "unknownAddressCourier": 0,
+        "vacantHouseMultiDay": 1,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 96.9
+      },
+      {
+        "dayNo": "DAY-12",
+        "date": "2024-03-02",
+        "label": "Mar 02",
+        "manifestCount": 48,
+        "physicalBagCount": 48,
+        "deliveredDirect": 38,
+        "resolvedViaFollowUp": 7,
+        "unknownAddressCourier": 2,
+        "vacantHouseMultiDay": 1,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 93.8
+      },
+      {
+        "dayNo": "DAY-13",
+        "date": "2024-03-04",
+        "label": "Mar 04",
+        "manifestCount": 28,
+        "physicalBagCount": 28,
+        "deliveredDirect": 24,
+        "resolvedViaFollowUp": 3,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 0,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 96.4
+      },
+      {
+        "dayNo": "DAY-14",
+        "date": "2024-03-05",
+        "label": "Mar 05",
+        "manifestCount": 40,
+        "physicalBagCount": 40,
+        "deliveredDirect": 33,
+        "resolvedViaFollowUp": 5,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 1,
+        "onTimeWaves": 2,
+        "onTimeCutoffPct": 100.0,
+        "deliverySuccessPct": 95.0
+      }
+    ],
+    "manifestSample": [
+      {
+        "manifestId": "JNT-01-AM",
+        "date": "2024-02-19",
+        "wave": "WAVE-AM",
+        "manifestCount": 18,
+        "physicalBagCount": 18,
+        "deliveredDirect": 15,
+        "resolvedViaFollowUp": 2,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 0,
+        "cutoffStatus": "ON-TIME"
+      },
+      {
+        "manifestId": "JNT-01-PM",
+        "date": "2024-02-19",
+        "wave": "WAVE-PM",
+        "manifestCount": 14,
+        "physicalBagCount": 14,
+        "deliveredDirect": 12,
+        "resolvedViaFollowUp": 2,
+        "unknownAddressCourier": 0,
+        "vacantHouseMultiDay": 0,
+        "cutoffStatus": "ON-TIME"
+      },
+      {
+        "manifestId": "JNT-02-AM",
+        "date": "2024-02-20",
+        "wave": "WAVE-AM",
+        "manifestCount": 21,
+        "physicalBagCount": 21,
+        "deliveredDirect": 17,
+        "resolvedViaFollowUp": 3,
+        "unknownAddressCourier": 0,
+        "vacantHouseMultiDay": 1,
+        "cutoffStatus": "ON-TIME"
+      },
+      {
+        "manifestId": "JNT-02-PM",
+        "date": "2024-02-20",
+        "wave": "WAVE-PM",
+        "manifestCount": 17,
+        "physicalBagCount": 17,
+        "deliveredDirect": 14,
+        "resolvedViaFollowUp": 2,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 0,
+        "cutoffStatus": "ON-TIME"
+      },
+      {
+        "manifestId": "JNT-03-AM",
+        "date": "2024-02-21",
+        "wave": "WAVE-AM",
+        "manifestCount": 15,
+        "physicalBagCount": 15,
+        "deliveredDirect": 13,
+        "resolvedViaFollowUp": 2,
+        "unknownAddressCourier": 0,
+        "vacantHouseMultiDay": 0,
+        "cutoffStatus": "ON-TIME"
+      },
+      {
+        "manifestId": "JNT-03-PM",
+        "date": "2024-02-21",
+        "wave": "WAVE-PM",
+        "manifestCount": 12,
+        "physicalBagCount": 12,
+        "deliveredDirect": 10,
+        "resolvedViaFollowUp": 1,
+        "unknownAddressCourier": 0,
+        "vacantHouseMultiDay": 1,
+        "cutoffStatus": "ON-TIME"
+      },
+      {
+        "manifestId": "JNT-04-AM",
+        "date": "2024-02-22",
+        "wave": "WAVE-AM",
+        "manifestCount": 24,
+        "physicalBagCount": 24,
+        "deliveredDirect": 19,
+        "resolvedViaFollowUp": 3,
+        "unknownAddressCourier": 1,
+        "vacantHouseMultiDay": 1,
+        "cutoffStatus": "ON-TIME"
+      },
+      {
+        "manifestId": "JNT-04-PM",
+        "date": "2024-02-22",
+        "wave": "WAVE-PM",
+        "manifestCount": 19,
+        "physicalBagCount": 19,
+        "deliveredDirect": 15,
+        "resolvedViaFollowUp": 3,
+        "unknownAddressCourier": 0,
+        "vacantHouseMultiDay": 1,
+        "cutoffStatus": "ON-TIME"
+      }
+    ]
+  },
+  "staffShiftBoard": {
+    "workbookFile": "assets/excel/Staff_Shift_Handoff_Incident_SLA_Board.xlsx",
+    "tabs": [
+      "Shift Coverage & Triage",
+      "Jobdesk & Incident Log"
+    ],
+    "kpis": {
+      "totalStaff": 16,
+      "activeStaff": 11,
+      "offDayStaff": 3,
+      "inactiveFlagged": 2,
+      "peerCoveredSlots": 5,
+      "effectiveCoveragePct": 100.0,
+      "majorIncidentsHeadAdmin": 5,
+      "minorIncidentsStaffPeer": 11,
+      "slaMetPct": 100.0,
+      "majorEscalations": 0
+    },
+    "formulas": [
+      "=IF(D8=\"Active\",\"ON SHIFT\",IF(E8<>\"\",\"PEER COVERED\",\"UNCOVERED GAP\"))",
+      "=IF(B26=0,0,(C26+F26)/B26)  /* Zero-Safe Effective Coverage % */",
+      "=IF(F6=\"Major Impact\",\"Major Impact -> Head Admin\",\"Minor Impact -> Staff + Peer Cover\")"
+    ],
+    "roster": [
+      {
+        "staffId": "STF-01",
+        "jobdesk": "Live Gate & Raid Watch",
+        "shiftWindow": "00:00 - 08:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 0,
+        "note": "Night gate patrol & join-spike filter"
+      },
+      {
+        "staffId": "STF-02",
+        "jobdesk": "Live Gate & Raid Watch",
+        "shiftWindow": "08:00 - 16:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 1,
+        "note": "Daytime spam filter + peer cover for STF-03"
+      },
+      {
+        "staffId": "STF-03",
+        "jobdesk": "Live Gate & Raid Watch",
+        "shiftWindow": "16:00 - 24:00 WIB",
+        "status": "Off Day",
+        "coveredBy": "STF-02",
+        "coverageGate": "PEER COVERED",
+        "minorIncidentsHandled": 0,
+        "note": "Scheduled rest day; task list covered by STF-02"
+      },
+      {
+        "staffId": "STF-04",
+        "jobdesk": "Live Gate & Raid Watch",
+        "shiftWindow": "16:00 - 24:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 1,
+        "note": "Peak evening raid & link-flood watch"
+      },
+      {
+        "staffId": "STF-05",
+        "jobdesk": "Ticket & Dispute Desk",
+        "shiftWindow": "00:00 - 08:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 1,
+        "note": "Overnight member ticket intake & Golongan I-II log"
+      },
+      {
+        "staffId": "STF-06",
+        "jobdesk": "Ticket & Dispute Desk",
+        "shiftWindow": "08:00 - 16:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 2,
+        "note": "Daytime appeal triage + peer cover for STF-08"
+      },
+      {
+        "staffId": "STF-07",
+        "jobdesk": "Ticket & Dispute Desk",
+        "shiftWindow": "16:00 - 24:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 0,
+        "note": "Evening dispute thread verification"
+      },
+      {
+        "staffId": "STF-08",
+        "jobdesk": "Ticket & Dispute Desk",
+        "shiftWindow": "08:00 - 16:00 WIB",
+        "status": "Inactive",
+        "coveredBy": "STF-06",
+        "coverageGate": "PEER COVERED",
+        "minorIncidentsHandled": 0,
+        "note": "48h inactivity flagged; queue reassigned to STF-06"
+      },
+      {
+        "staffId": "STF-09",
+        "jobdesk": "Event & Channel Ops",
+        "shiftWindow": "08:00 - 16:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 1,
+        "note": "Daily room permissions & scheduled event checklist"
+      },
+      {
+        "staffId": "STF-10",
+        "jobdesk": "Event & Channel Ops",
+        "shiftWindow": "16:00 - 24:00 WIB",
+        "status": "Off Day",
+        "coveredBy": "STF-11",
+        "coverageGate": "PEER COVERED",
+        "minorIncidentsHandled": 0,
+        "note": "Planned off day; evening room checks covered by STF-11"
+      },
+      {
+        "staffId": "STF-11",
+        "jobdesk": "Event & Channel Ops",
+        "shiftWindow": "16:00 - 24:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 2,
+        "note": "Prime-time event queue + peer cover for STF-10"
+      },
+      {
+        "staffId": "STF-12",
+        "jobdesk": "Event & Channel Ops",
+        "shiftWindow": "00:00 - 08:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 1,
+        "note": "Late-night voice/text room cleanup checklist"
+      },
+      {
+        "staffId": "STF-13",
+        "jobdesk": "Trial Staff & Audit Support",
+        "shiftWindow": "08:00 - 16:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 1,
+        "note": "MS Excel backlog check & trial staff task pairing"
+      },
+      {
+        "staffId": "STF-14",
+        "jobdesk": "Trial Staff & Audit Support",
+        "shiftWindow": "16:00 - 24:00 WIB",
+        "status": "Active",
+        "coveredBy": "Direct On-Shift",
+        "coverageGate": "ON SHIFT",
+        "minorIncidentsHandled": 1,
+        "note": "Rulebook citation logging + peer cover for STF-16"
+      },
+      {
+        "staffId": "STF-15",
+        "jobdesk": "Trial Staff & Audit Support",
+        "shiftWindow": "08:00 - 16:00 WIB",
+        "status": "Off Day",
+        "coveredBy": "STF-13",
+        "coverageGate": "PEER COVERED",
+        "minorIncidentsHandled": 0,
+        "note": "Scheduled off day; audit log covered by STF-13"
+      },
+      {
+        "staffId": "STF-16",
+        "jobdesk": "Trial Staff & Audit Support",
+        "shiftWindow": "16:00 - 24:00 WIB",
+        "status": "Inactive",
+        "coveredBy": "STF-14",
+        "coverageGate": "PEER COVERED",
+        "minorIncidentsHandled": 0,
+        "note": "Study-week inactivity noted; tasks covered by STF-14"
+      }
+    ],
+    "jobdeskRollup": [
+      {
+        "jobdesk": "Live Gate & Raid Watch",
+        "totalStaff": 4,
+        "active": 3,
+        "offDay": 1,
+        "inactive": 0,
+        "peerCovered": 1,
+        "coveragePct": 100.0
+      },
+      {
+        "jobdesk": "Ticket & Dispute Desk",
+        "totalStaff": 4,
+        "active": 3,
+        "offDay": 0,
+        "inactive": 1,
+        "peerCovered": 1,
+        "coveragePct": 100.0
+      },
+      {
+        "jobdesk": "Event & Channel Ops",
+        "totalStaff": 4,
+        "active": 3,
+        "offDay": 1,
+        "inactive": 0,
+        "peerCovered": 1,
+        "coveragePct": 100.0
+      },
+      {
+        "jobdesk": "Trial Staff & Audit Support",
+        "totalStaff": 4,
+        "active": 2,
+        "offDay": 1,
+        "inactive": 1,
+        "peerCovered": 2,
+        "coveragePct": 100.0
+      }
+    ],
+    "incidents": [
+      {
+        "incidentId": "INC-2601",
+        "dateShift": "2026-11-02 · Night",
+        "jobdesk": "Live Gate & Raid Watch",
+        "tier": "Golongan V",
+        "summary": "Coordinated 45-account join flood at 01:20 WIB",
+        "impact": "Major Impact",
+        "handler": "HEAD-ADMIN",
+        "routing": "Major Impact -> Head Admin",
+        "targetSlaMin": 15,
+        "actualMin": 7,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2602",
+        "dateShift": "2026-11-02 · Day",
+        "jobdesk": "Ticket & Dispute Desk",
+        "tier": "Golongan I",
+        "summary": "Duplicate slow-mode warning inquiry in ticket queue",
+        "impact": "Minor Impact",
+        "handler": "STF-06",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 18,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2603",
+        "dateShift": "2026-11-03 · Evening",
+        "jobdesk": "Event & Channel Ops",
+        "tier": "Golongan II",
+        "summary": "Off-topic media batch posted inside event lobby",
+        "impact": "Minor Impact",
+        "handler": "STF-11",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 14,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2604",
+        "dateShift": "2026-11-04 · Evening",
+        "jobdesk": "Ticket & Dispute Desk",
+        "tier": "Golongan IV",
+        "summary": "Repeat rule-challenger group testing sanction loophole",
+        "impact": "Major Impact",
+        "handler": "HEAD-ADMIN",
+        "routing": "Major Impact -> Head Admin",
+        "targetSlaMin": 15,
+        "actualMin": 11,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2605",
+        "dateShift": "2026-11-05 · Day",
+        "jobdesk": "Trial Staff & Audit Support",
+        "tier": "Golongan I",
+        "summary": "Trial moderator citation format correction in MS Excel",
+        "impact": "Minor Impact",
+        "handler": "STF-13",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 22,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2606",
+        "dateShift": "2026-11-06 · Evening",
+        "jobdesk": "Live Gate & Raid Watch",
+        "tier": "Golongan III",
+        "summary": "Impersonation nickname caught at entry gate",
+        "impact": "Minor Impact",
+        "handler": "STF-04",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 16,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2607",
+        "dateShift": "2026-11-07 · Day",
+        "jobdesk": "Ticket & Dispute Desk",
+        "tier": "Golongan II",
+        "summary": "Queue handoff during STF-08 inactivity window (peer cover)",
+        "impact": "Minor Impact",
+        "handler": "STF-06",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 24,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2608",
+        "dateShift": "2026-11-08 · Night",
+        "jobdesk": "Live Gate & Raid Watch",
+        "tier": "Golongan VI",
+        "summary": "Phishing link wave blocked & logged under Kitab Hukum",
+        "impact": "Major Impact",
+        "handler": "HEAD-ADMIN",
+        "routing": "Major Impact -> Head Admin",
+        "targetSlaMin": 15,
+        "actualMin": 6,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2609",
+        "dateShift": "2026-11-09 · Evening",
+        "jobdesk": "Event & Channel Ops",
+        "tier": "Golongan II",
+        "summary": "Event room permission mismatch fixed during STF-10 off day",
+        "impact": "Minor Impact",
+        "handler": "STF-11",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 19,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2610",
+        "dateShift": "2026-11-10 · Day",
+        "jobdesk": "Event & Channel Ops",
+        "tier": "Golongan I",
+        "summary": "Scheduled announcement pin timing adjustment",
+        "impact": "Minor Impact",
+        "handler": "STF-09",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 12,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2611",
+        "dateShift": "2026-11-11 · Evening",
+        "jobdesk": "Ticket & Dispute Desk",
+        "tier": "Golongan V",
+        "summary": "Cross-staff sanction appeal requiring MS Word conflict note",
+        "impact": "Major Impact",
+        "handler": "HEAD-ADMIN",
+        "routing": "Major Impact -> Head Admin",
+        "targetSlaMin": 15,
+        "actualMin": 13,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2612",
+        "dateShift": "2026-11-12 · Night",
+        "jobdesk": "Ticket & Dispute Desk",
+        "tier": "Golongan II",
+        "summary": "Member cooldown timer check & standard template reply",
+        "impact": "Minor Impact",
+        "handler": "STF-05",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 21,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2613",
+        "dateShift": "2026-11-13 · Evening",
+        "jobdesk": "Trial Staff & Audit Support",
+        "tier": "Golongan III",
+        "summary": "Peer-covered backlog check while STF-16 inactive",
+        "impact": "Minor Impact",
+        "handler": "STF-14",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 27,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2614",
+        "dateShift": "2026-11-14 · Evening",
+        "jobdesk": "Live Gate & Raid Watch",
+        "tier": "Golongan II",
+        "summary": "Peer-covered evening gate check during STF-03 off day",
+        "impact": "Minor Impact",
+        "handler": "STF-02",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 15,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2615",
+        "dateShift": "2026-11-15 · Night",
+        "jobdesk": "Event & Channel Ops",
+        "tier": "Golongan I",
+        "summary": "Late-night room archive reset after community Q&A",
+        "impact": "Minor Impact",
+        "handler": "STF-12",
+        "routing": "Minor Impact -> Staff + Peer Cover",
+        "targetSlaMin": 45,
+        "actualMin": 17,
+        "slaStatus": "WITHIN SLA"
+      },
+      {
+        "incidentId": "INC-2616",
+        "dateShift": "2026-11-16 · Evening",
+        "jobdesk": "Live Gate & Raid Watch",
+        "tier": "Golongan VI",
+        "summary": "Multi-channel disruption attempt contained with zero escalation",
+        "impact": "Major Impact",
+        "handler": "HEAD-ADMIN",
+        "routing": "Major Impact -> Head Admin",
+        "targetSlaMin": 15,
+        "actualMin": 9,
+        "slaStatus": "WITHIN SLA"
+      }
+    ]
+  }
+}
